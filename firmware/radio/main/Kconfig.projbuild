@@ -1,0 +1,7 @@
+menu "SDR radio board"
+
+config IQB_SYNC_GPIO
+    int "Frame pulse, output of the transmit board and input of the receive board"
+    default 4
+
+endmenu

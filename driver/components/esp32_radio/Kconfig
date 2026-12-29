@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: Apache-2.0
+menu "ESP32-S3 radio"
+
+    config ESP32_RADIO_PLL_DIRECT
+        bool "Write the PLL word directly"
+        default y
+        help
+            Selects the nearest PLL step. When disabled, the driver uses the
+            nearest step that a vendor call in whole kHz can reach, which
+            leaves an error of up to about 730 Hz at the PLL.
+
+endmenu

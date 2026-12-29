@@ -1,0 +1,22 @@
+[package]
+name = "esp32-sdr-soapy"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "Apache-2.0"
+description = "C interface behind the esp32 SoapySDR module."
+publish = false
+authors.workspace = true
+
+[lib]
+name = "esp32_sdr_soapy"
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+esp32-sdr = { path = ".." }
+log = "0.4"
+num-complex = "0.4"
+parking_lot = "0.12"
+
+[dev-dependencies]
+esp32-sdr-sim = { path = "../sim" }

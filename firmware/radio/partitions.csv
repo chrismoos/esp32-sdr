@@ -1,0 +1,4 @@
+# The nvs partition holds the crystal error. It is behind the application, so that writing a merged image keeps it.
+# Name, Type, SubType, Offset, Size
+factory, app, factory, 0x10000, 1M
+nvs, data, nvs, 0x110000, 0x6000

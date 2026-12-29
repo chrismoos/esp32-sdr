@@ -1,0 +1,18 @@
+[package]
+name = "esp32-sdr-sim"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.85"
+license = "Apache-2.0"
+description = "Simulated boards that run the firmware's C code, for tests of the host library."
+publish = false
+authors.workspace = true
+
+[dependencies]
+esp32-sdr = { path = ".." }
+
+[dev-dependencies]
+num-complex = "0.4"
+
+[build-dependencies]
+cc = "1"
