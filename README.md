@@ -21,6 +21,14 @@ This table shows the limits of the radio:
 | Sample rates | up to 1.2 MS/s |
 | Samples | 8-bit I and Q |
 
+## Applications
+
+Below are some of the applications tested with this library:
+
+- [136BTS](https://github.com/chrismoos/136-bts) runs a D-AMPS (IS-136) cell.
+- [Osmocom](https://github.com/chrismoos/sdr-hal/blob/main/docs/applications.md#osmocom-gsm-and-edge) runs a GSM and EDGE
+  cell with osmo-trx. The instructions are in the documentation of sdr-hal.
+
 ## Quick start
 
 The radio requires two ESP32-S3 boards with a built-in USB port.
